@@ -1,2 +1,2 @@
 require("config.options")
-require("config.kickstart")
+require("config.config-wrapper")
